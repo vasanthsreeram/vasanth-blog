@@ -1,0 +1,33 @@
+baseURL: "https://vasanth.my/"
+languageCode: "en-us"
+title: "Vasanth Sreeram"
+theme: "PaperMod"
+
+params:
+  profileMode:
+    enabled: true
+    title: "Vasanth Sreeram"
+    subtitle: "Builder · Founder · Underdog"
+    imageUrl: ""
+    imageTitle: ""
+  socialIcons:
+    - name: "github"
+      url: "https://github.com/vasanthsreeram"
+    - name: "linkedin"
+      url: "https://linkedin.com/in/vasanthsreeram"
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: story
+      name: My Story
+      url: /posts/my-story/
+      weight: 20
